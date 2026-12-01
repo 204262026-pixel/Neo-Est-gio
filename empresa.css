@@ -1,0 +1,294 @@
+.empresa-hero {
+    grid-template-columns: minmax(0, 1.02fr) minmax(0, .98fr);
+    gap: clamp(40px, 7vw, 84px);
+    min-height: 620px;
+    padding-top: 82px;
+    padding-bottom: 82px;
+}
+
+.empresa-hero .hero-conteudo {
+    width: auto;
+    max-width: none;
+    margin: 0;
+}
+
+.empresa-hero .hero-texto {
+    max-width: 620px;
+}
+
+.empresa-hero h1 {
+    font-size: clamp(42px, 5.2vw, 64px);
+}
+
+.empresa-hero-imagem {
+    position: relative;
+    min-height: 440px;
+    overflow: hidden;
+    isolation: isolate;
+    margin: 0;
+    border: 8px solid #FFFFFF;
+    border-radius: 32px;
+    background: var(--roxo-claro);
+    box-shadow: 0 28px 70px rgba(17, 24, 39, .16);
+}
+
+.empresa-hero-imagem::after {
+    content: "";
+    position: absolute;
+    z-index: 1;
+    inset: 38% 0 0;
+    background: linear-gradient(180deg, transparent, rgba(17, 24, 39, .67));
+}
+
+.empresa-hero-imagem img,
+.empresa-beneficios-imagem img,
+.empresa-cta-foto {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.empresa-hero-imagem img {
+    position: absolute;
+    z-index: 0;
+    inset: 0;
+    transition: transform .7s ease;
+}
+
+.empresa-hero-imagem:hover img {
+    transform: scale(1.04);
+}
+
+.empresa-hero-selo {
+    position: absolute;
+    z-index: 2;
+    right: 22px;
+    bottom: 22px;
+    left: 22px;
+    display: grid;
+    gap: 6px;
+    padding: 22px 24px;
+    color: #FFFFFF;
+    border: 1px solid rgba(255, 255, 255, .32);
+    border-radius: 16px;
+    background: rgba(17, 24, 39, .28);
+    backdrop-filter: blur(12px);
+}
+
+.empresa-hero-selo span {
+    color: rgba(255, 255, 255, .82);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+}
+
+.empresa-hero-selo strong {
+    font-size: 18px;
+    line-height: 1.4;
+}
+
+.jornada-empresa {
+    max-width: 1100px;
+    margin: 0 auto 44px;
+    padding: 26px;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+    list-style: none;
+    border: 1px solid var(--borda);
+    border-radius: 20px;
+    background: #FFFFFF;
+    box-shadow: 0 10px 32px rgba(17, 24, 39, .05);
+}
+
+.jornada-empresa li {
+    position: relative;
+    min-width: 0;
+    padding: 8px 18px;
+    display: grid;
+    align-content: start;
+    gap: 7px;
+}
+
+.jornada-empresa li:not(:last-child)::after {
+    content: "→";
+    position: absolute;
+    top: 17px;
+    right: -13px;
+    color: var(--turquesa);
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.jornada-empresa li > span {
+    color: var(--roxo);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: .08em;
+}
+
+.jornada-empresa li strong {
+    color: var(--texto);
+    font-size: 17px;
+}
+
+.jornada-empresa li small {
+    color: var(--texto-secundario);
+    font-size: 13px;
+    line-height: 1.55;
+}
+
+.empresa-beneficios-imagem {
+    position: relative;
+    grid-column: 1;
+    grid-row: 2;
+    min-height: 300px;
+    overflow: hidden;
+    margin: 0;
+    border-radius: 20px;
+    box-shadow: var(--sombra);
+}
+
+.empresa-beneficios-imagem img {
+    position: absolute;
+    inset: 0;
+    transition: transform .6s ease;
+}
+
+.empresa-beneficios-imagem:hover img {
+    transform: scale(1.04);
+}
+
+.empresa-beneficios-imagem figcaption {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    padding: 34px 22px 20px;
+    color: #FFFFFF;
+    font-size: 15px;
+    font-weight: 700;
+    background: linear-gradient(transparent, rgba(17, 24, 39, .75));
+}
+
+.empresa-hero .tag {
+    color: var(--roxo);
+}
+
+.empresa-cta {
+    isolation: isolate;
+    background: linear-gradient(115deg, rgba(83, 18, 140, .92), rgba(68, 80, 177, .85), rgba(0, 110, 127, .86));
+}
+
+.empresa-cta-foto {
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    opacity: .22;
+}
+
+.empresa-cta .cta-conteudo {
+    position: relative;
+}
+
+.empresa-hero .botao-principal,
+.empresa-hero .botao-secundario,
+.empresa-cta .botao-principal,
+.empresa-cta .botao-outline {
+    transition: transform .25s ease, box-shadow .25s ease, background-color .25s ease;
+}
+
+.empresa-hero .botao-principal:hover,
+.empresa-hero .botao-secundario:hover,
+.empresa-cta .botao-principal:hover,
+.empresa-cta .botao-outline:hover {
+    transform: translateY(-3px);
+}
+
+@media (max-width: 900px) {
+    .empresa-hero {
+        grid-template-columns: minmax(0, 1fr) minmax(0, .9fr);
+        gap: 34px;
+    }
+
+    .empresa-hero-imagem {
+        min-height: 390px;
+    }
+
+    .jornada-empresa {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .jornada-empresa li:nth-child(2)::after {
+        display: none;
+    }
+
+    .beneficios.empresa-beneficios {
+        grid-template-columns: 1fr;
+    }
+
+    .empresa-beneficios-imagem,
+    .beneficio-conteudo {
+        grid-column: auto;
+        grid-row: auto;
+    }
+}
+
+@media (max-width: 700px) {
+    .empresa-hero {
+        grid-template-columns: 1fr;
+        gap: 34px;
+        padding-top: 62px;
+        padding-bottom: 64px;
+    }
+
+    .empresa-hero-imagem {
+        min-height: 330px;
+        border-width: 5px;
+        border-radius: 25px;
+    }
+
+    .empresa-hero-selo {
+        right: 14px;
+        bottom: 14px;
+        left: 14px;
+        padding: 17px;
+    }
+
+    .empresa-hero-selo strong {
+        font-size: 16px;
+    }
+
+    .jornada-empresa {
+        grid-template-columns: 1fr;
+        gap: 8px;
+        padding: 20px;
+    }
+
+    .jornada-empresa li {
+        padding: 12px 12px 16px 44px;
+    }
+
+    .jornada-empresa li:not(:last-child)::after,
+    .jornada-empresa li:nth-child(2)::after {
+        top: auto;
+        right: auto;
+        bottom: -13px;
+        left: 17px;
+        display: block;
+        content: "↓";
+    }
+
+    .empresa-beneficios-imagem {
+        min-height: 250px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .empresa-hero-imagem img,
+    .empresa-beneficios-imagem img {
+        transition: none;
+    }
+}

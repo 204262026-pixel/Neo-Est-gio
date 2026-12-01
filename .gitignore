@@ -1,0 +1,6 @@
+/banco.sql
+/conexao.php
+/teste_conexao.php
+/.env
+/.env.*
+*.log

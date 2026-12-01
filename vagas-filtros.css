@@ -1,0 +1,69 @@
+.filtros-vagas {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-items: end;
+    margin: 30px auto 14px;
+}
+
+.filtros-vagas .search-group {
+    min-width: 0;
+}
+
+.filtros-vagas .search-select {
+    min-height: 48px;
+}
+
+.filtros-acoes {
+    display: flex;
+    grid-column: 1 / -1;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.filtros-acoes button {
+    min-height: 46px;
+}
+
+.resultado-vagas {
+    max-width: 1100px;
+    margin: 0 auto 18px;
+    color: var(--texto-secundario);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.sem-resultados {
+    max-width: 1100px;
+    margin: 0 auto 24px;
+}
+
+.sem-resultados[hidden] {
+    display: none;
+}
+
+@media (max-width: 900px) {
+    .filtros-vagas {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        margin-right: 5%;
+        margin-left: 5%;
+    }
+
+    .resultado-vagas,
+    .sem-resultados {
+        margin-right: 5%;
+        margin-left: 5%;
+    }
+}
+
+@media (max-width: 700px) {
+    .filtros-vagas {
+        grid-template-columns: 1fr;
+        margin-bottom: 20px;
+    }
+
+    .filtros-acoes {
+        grid-column: auto;
+        align-items: stretch;
+        flex-direction: column;
+    }
+}

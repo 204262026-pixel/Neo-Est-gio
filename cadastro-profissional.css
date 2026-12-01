@@ -1,0 +1,463 @@
+.cadastro-pagina {
+    display: flex;
+    min-height: calc(100vh - 78px - 80px);
+    align-items: center;
+    padding: clamp(36px, 5vw, 72px) 5%;
+}
+
+.cadastro-layout {
+    display: grid;
+    grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+    align-items: center;
+    gap: clamp(36px, 6vw, 82px);
+    width: 100%;
+    max-width: 1220px;
+    margin: 0 auto;
+}
+
+.cadastro-apresentacao {
+    max-width: 510px;
+    padding: 18px 0;
+}
+
+.cadastro-selo,
+.cadastro-etiqueta {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: #7820B5;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.25px;
+    text-transform: uppercase;
+}
+
+.cadastro-selo {
+    padding: 10px 14px;
+    border: 1px solid rgba(168, 32, 245, .13);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, .76);
+}
+
+.cadastro-selo svg {
+    width: 19px;
+    height: 19px;
+    flex: 0 0 auto;
+    color: var(--roxo);
+}
+
+.cadastro-apresentacao h1 {
+    max-width: 540px;
+    margin: 25px 0 16px;
+    color: var(--texto);
+    font-size: clamp(36px, 4.5vw, 54px);
+    line-height: 1.08;
+    letter-spacing: -1.7px;
+}
+
+.cadastro-apresentacao > p {
+    max-width: 490px;
+    color: var(--texto-secundario);
+    font-size: 17px;
+    line-height: 1.75;
+}
+
+.cadastro-beneficios {
+    display: grid;
+    gap: 24px;
+    margin: 34px 0;
+    list-style: none;
+}
+
+.cadastro-beneficios li {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.beneficio-icone {
+    display: grid;
+    width: 46px;
+    height: 46px;
+    flex: 0 0 auto;
+    place-items: center;
+    border: 1px solid rgba(0, 191, 195, .16);
+    border-radius: 14px;
+    color: #078A8D;
+    background: rgba(0, 191, 195, .08);
+}
+
+.beneficio-icone svg {
+    width: 23px;
+    height: 23px;
+}
+
+.cadastro-beneficios strong,
+.cadastro-beneficios small {
+    display: block;
+}
+
+.cadastro-beneficios strong {
+    margin: 1px 0 4px;
+    color: var(--texto);
+    font-size: 15px;
+}
+
+.cadastro-beneficios small {
+    max-width: 340px;
+    color: var(--texto-secundario);
+    font-size: 14px;
+    line-height: 1.55;
+}
+
+.cadastro-nota {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    max-width: 430px;
+    padding: 16px 18px;
+    border: 1px solid rgba(0, 191, 195, .15);
+    border-radius: 14px;
+    background: linear-gradient(110deg, rgba(0, 191, 195, .07), rgba(168, 32, 245, .05));
+}
+
+.cadastro-nota > span {
+    display: grid;
+    width: 22px;
+    height: 22px;
+    flex: 0 0 auto;
+    place-items: center;
+    border-radius: 50%;
+    color: #FFFFFF;
+    background: var(--turquesa);
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.cadastro-nota p {
+    color: var(--texto-secundario);
+    font-size: 13px;
+    line-height: 1.55;
+}
+
+.cadastro-nota strong {
+    color: var(--texto);
+}
+
+.cadastro-formulario-wrap {
+    width: 100%;
+    max-width: 700px;
+    justify-self: end;
+    padding: clamp(26px, 4vw, 44px);
+    border: 1px solid rgba(229, 231, 235, .95);
+    border-radius: 24px;
+    background: #FFFFFF;
+    box-shadow: 0 24px 65px rgba(17, 24, 39, .1);
+}
+
+.cadastro-formulario-wrap .cadastro-titulo {
+    margin-bottom: 27px;
+    text-align: left;
+}
+
+.cadastro-formulario-wrap .cadastro-titulo h2 {
+    margin: 9px 0 7px;
+    color: var(--texto);
+    font-size: clamp(30px, 3.2vw, 38px);
+    line-height: 1.15;
+    letter-spacing: -1px;
+}
+
+.cadastro-formulario-wrap .cadastro-titulo p {
+    color: var(--texto-secundario);
+    font-size: 15px;
+}
+
+.cadastro-formulario {
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+}
+
+.cadastro-campos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px 16px;
+}
+
+.cadastro-campos .campo {
+    min-width: 0;
+}
+
+.cadastro-campos .campo-largo {
+    grid-column: 1 / -1;
+}
+
+.cadastro-campos .campo label {
+    color: #293244;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.cadastro-campos .campo input {
+    min-height: 50px;
+    padding: 0 14px;
+    border-color: #DDE2EA;
+    border-radius: 11px;
+    font-size: 14px;
+}
+
+.cadastro-campos .campo input::placeholder {
+    color: #9AA3B2;
+}
+
+.cadastro-campos .campo input:focus {
+    border-color: var(--roxo);
+    box-shadow: 0 0 0 3px rgba(168, 32, 245, .1);
+}
+
+.cadastro-label-linha {
+    display: flex;
+    min-height: 21px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.senha-alternar {
+    padding: 2px 0;
+    border: 0;
+    color: #7820B5;
+    background: transparent;
+    cursor: pointer;
+    font: inherit;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.senha-alternar:hover {
+    color: #5D168F;
+    text-decoration: underline;
+}
+
+.senha-confirmacao {
+    display: flex;
+    min-height: 18px;
+    align-items: center;
+    gap: 6px;
+    color: var(--texto-secundario);
+    font-size: 12px;
+    line-height: 1.45;
+}
+
+.senha-confirmacao.cumprido {
+    color: #087C67;
+}
+
+.senha-confirmacao.invalida {
+    color: #B42318;
+}
+
+.confirmacao-dados {
+    margin-top: 24px;
+    padding: 20px;
+    border: 1px solid rgba(168, 32, 245, .14);
+    border-radius: 16px;
+    background: linear-gradient(125deg, rgba(168, 32, 245, .045), rgba(0, 191, 195, .055)), #FFFFFF;
+}
+
+.confirmacao-dados-cabecalho {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.confirmacao-dados-icone {
+    display: grid;
+    width: 38px;
+    height: 38px;
+    flex: 0 0 auto;
+    place-items: center;
+    border-radius: 12px;
+    color: #7820B5;
+    background: rgba(168, 32, 245, .09);
+}
+
+.confirmacao-dados-icone svg {
+    width: 21px;
+    height: 21px;
+}
+
+.confirmacao-dados h3 {
+    margin: 0 0 3px;
+    color: var(--texto);
+    font-size: 16px;
+}
+
+.confirmacao-dados-cabecalho p {
+    color: var(--texto-secundario);
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.resumo-dados {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.resumo-dado {
+    min-width: 0;
+    padding: 11px 13px;
+    border: 1px solid rgba(229, 231, 235, .9);
+    border-radius: 11px;
+    background: rgba(255, 255, 255, .86);
+}
+
+.resumo-dado dt {
+    margin-bottom: 4px;
+    color: var(--texto-secundario);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .3px;
+    text-transform: uppercase;
+}
+
+.resumo-dado dd {
+    overflow-wrap: anywhere;
+    color: var(--texto);
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.45;
+}
+
+.cadastro-acao {
+    margin-top: 27px;
+}
+
+.cadastro-acao button {
+    display: flex;
+    width: 100%;
+    min-height: 54px;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border-radius: 12px;
+    background: linear-gradient(110deg, var(--roxo), #8526CE 60%, var(--turquesa));
+    box-shadow: 0 12px 25px rgba(126, 40, 190, .2);
+}
+
+.cadastro-acao button span {
+    font-size: 20px;
+    line-height: 1;
+    transition: transform .2s ease;
+}
+
+.cadastro-acao button:hover span {
+    transform: translateX(3px);
+}
+
+.cadastro-login {
+    margin-top: 20px;
+    color: var(--texto-secundario);
+    text-align: center;
+    font-size: 14px;
+}
+
+.cadastro-login a {
+    color: #7820B5;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.cadastro-login a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 980px) {
+    .cadastro-layout {
+        max-width: 740px;
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .cadastro-apresentacao {
+        max-width: 740px;
+    }
+
+    .cadastro-apresentacao h1 {
+        max-width: 650px;
+    }
+
+    .cadastro-beneficios {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .cadastro-nota {
+        max-width: none;
+    }
+
+    .cadastro-formulario-wrap {
+        max-width: none;
+        justify-self: stretch;
+    }
+}
+
+@media (max-width: 700px) {
+    .cadastro-pagina {
+        min-height: 0;
+        padding: 34px 5% 48px;
+    }
+
+    .cadastro-layout {
+        gap: 22px;
+    }
+
+    .cadastro-apresentacao {
+        padding: 0;
+    }
+
+    .cadastro-apresentacao h1 {
+        margin-top: 18px;
+        font-size: clamp(32px, 9vw, 42px);
+        letter-spacing: -1.1px;
+    }
+
+    .cadastro-apresentacao > p {
+        font-size: 15px;
+    }
+
+    .cadastro-beneficios {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        margin: 23px 0;
+    }
+
+    .cadastro-formulario-wrap {
+        padding: 26px 20px;
+        border-radius: 20px;
+    }
+
+    .cadastro-campos {
+        grid-template-columns: 1fr;
+        gap: 17px;
+    }
+
+    .cadastro-campos .campo-largo {
+        grid-column: auto;
+    }
+
+    .resumo-dados {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .cadastro-acao button span {
+        transition: none;
+    }
+}

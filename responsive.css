@@ -1,0 +1,338 @@
+/* Ajustes compartilhados de responsividade */
+
+html {
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+    scroll-padding-top: 88px;
+}
+
+body {
+    min-width: 0;
+    overflow-x: hidden;
+}
+
+img,
+svg,
+video {
+    max-width: 100%;
+    height: auto;
+}
+
+button,
+input,
+select,
+textarea {
+    max-width: 100%;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid rgba(0, 191, 195, .55);
+    outline-offset: 3px;
+}
+
+.menu-toggle {
+    display: none;
+    width: 44px;
+    height: 44px;
+    padding: 8px;
+    border: 1px solid var(--borda, #E5E7EB);
+    border-radius: 10px;
+    color: var(--texto, #111827);
+    background: #FFFFFF;
+    cursor: pointer;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 24px;
+    height: 2px;
+    margin: 4px auto;
+    background: currentColor;
+    border-radius: 2px;
+}
+
+.reveal-ready [data-reveal] {
+    opacity: 0;
+    transform: translateY(22px);
+    transition: opacity .65s ease, transform .65s ease;
+}
+
+.reveal-ready [data-reveal].is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+    }
+
+    .reveal-ready [data-reveal] {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+.header .logo {
+    flex-shrink: 0;
+}
+
+.header .menu {
+    min-width: 0;
+}
+
+.header .menu a {
+    white-space: nowrap;
+}
+
+.search-bar {
+    align-items: stretch;
+}
+
+.search-group {
+    min-width: 0;
+}
+
+.vaga-card,
+.card,
+.passo,
+.beneficio,
+.processo-card,
+.beneficio-card,
+.formulario,
+.login-card {
+    min-width: 0;
+}
+
+.vaga-info > span:last-child,
+.coluna li,
+.hero p,
+.sobre-conteudo p {
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 900px) {
+    .header {
+        padding-right: 5%;
+        padding-left: 5%;
+    }
+
+    .hero,
+    .sobre-resumo,
+    .beneficios,
+    .numeros {
+        gap: 40px;
+    }
+
+    .passos-container,
+    .processo {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .beneficios-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .parceiros-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 700px) {
+    .header {
+        min-height: 70px;
+        padding-top: 12px;
+        padding-bottom: 12px;
+        position: relative;
+    }
+
+    .header .logo img {
+        width: 132px;
+    }
+
+    .menu-toggle {
+        display: block;
+        flex-shrink: 0;
+    }
+
+    .header:has(.menu-toggle) {
+        flex-wrap: wrap;
+    }
+
+    .header .menu {
+        display: none;
+        flex: 1 0 100%;
+        width: 100%;
+        padding-top: 12px;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        border-top: 1px solid var(--borda, #E5E7EB);
+    }
+
+    .header .menu.menu-aberto {
+        display: flex;
+    }
+
+    .header .menu a {
+        width: 100%;
+        padding: 13px 8px;
+        text-align: center;
+    }
+
+    .hero,
+    .sobre-resumo,
+    .beneficios,
+    .numeros,
+    .passos-container,
+    .processo,
+    .beneficios-grid,
+    .parceiros-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero,
+    .sobre-resumo,
+    .como-funciona,
+    .beneficios,
+    .numeros,
+    .parceiros,
+    .cta-final,
+    .cta {
+        padding: 64px 5%;
+    }
+
+    .hero {
+        min-height: auto;
+        gap: 40px;
+    }
+
+    .hero h1,
+    .hero h1 span {
+        font-size: clamp(2.25rem, 11vw, 4rem);
+        letter-spacing: -1px;
+    }
+
+    .hero p {
+        font-size: 16px;
+        line-height: 1.65;
+    }
+
+    .hero-imagem,
+    .sobre-imagem {
+        min-height: 260px;
+        border-radius: 24px;
+    }
+
+    .hero-card {
+        width: 100%;
+        padding: 26px 22px;
+    }
+
+    .hero-card h3 {
+        font-size: 25px;
+    }
+
+    .hero-botoes,
+    .cta-botoes,
+    .botoes {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .hero-botoes .btn,
+    .cta-botoes .btn,
+    .botoes > a {
+        width: 100%;
+    }
+
+    .hero-informacoes {
+        gap: 20px;
+        flex-wrap: wrap;
+        margin-top: 32px;
+    }
+
+    .passo.destaque,
+    .processo-card.destaque {
+        transform: none;
+    }
+
+    .passo.destaque:hover,
+    .processo-card.destaque:hover {
+        transform: translateY(-4px);
+    }
+
+    .search-bar {
+        flex-direction: column;
+        margin-right: 0;
+        margin-left: 0;
+        padding: 18px;
+    }
+
+    .search-bar button {
+        width: 100%;
+        min-height: 46px;
+    }
+
+    .vagas-main {
+        padding: 64px 5%;
+    }
+
+    .vagas-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .vaga-card {
+        padding: 22px 18px;
+    }
+
+    .vaga-titulo {
+        font-size: 20px;
+    }
+
+    .formulario {
+        padding: 24px 18px;
+    }
+
+    .titulo-secao {
+        gap: 12px;
+    }
+
+    .titulo-secao h2 {
+        font-size: 20px;
+    }
+
+    .acao button,
+    .login-card .botao {
+        width: 100%;
+    }
+
+    .rodape-colunas {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .rodape {
+        padding: 50px 5% 22px;
+    }
+}
+
+@media (min-width: 701px) {
+    .header .menu {
+        display: flex !important;
+    }
+}

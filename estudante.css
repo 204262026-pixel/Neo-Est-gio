@@ -1,0 +1,608 @@
+/* =========================
+   PÁGINA DO ESTUDANTE
+   ========================= */
+
+.conteudo {
+    padding: 100px 7%;
+    background:
+        radial-gradient(
+            circle at 90% 10%,
+            rgba(175, 115, 208, 0.16),
+            transparent 28%
+        ),
+        var(--fundo);
+}
+
+.topo {
+    max-width: 800px;
+    margin: 0 auto 60px;
+    text-align: center;
+}
+
+.topo::before {
+    content: "PARA ESTUDANTES";
+    display: block;
+    margin-bottom: 14px;
+    color: var(--turquesa);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.topo h1 {
+    color: var(--texto);
+    font-size: clamp(36px, 5vw, 56px);
+    line-height: 1.15;
+    letter-spacing: -1.5px;
+}
+
+.cards-grid {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto 24px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.card {
+    min-height: 190px;
+    padding: 30px 26px;
+    background: var(--branco);
+    border: 1px solid var(--borda);
+    border-radius: var(--raio);
+    box-shadow: 0 8px 25px rgba(17, 24, 39, 0.04);
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: rgba(168, 32, 245, 0.25);
+    box-shadow: var(--sombra-hover);
+}
+
+.card h3 {
+    margin-bottom: 12px;
+    color: var(--texto);
+    font-size: 20px;
+    line-height: 1.3;
+}
+
+.card h3::before {
+    content: "";
+    display: block;
+    width: 42px;
+    height: 4px;
+    margin-bottom: 22px;
+    border-radius: 10px;
+    background: linear-gradient(90deg, var(--roxo), var(--turquesa));
+}
+
+.card p {
+    color: var(--texto-secundario);
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* O rodapé desta página usa uma estrutura mais completa que o rodapé da empresa. */
+.rodape {
+    padding: 70px 7% 24px;
+    background: #111827;
+    color: #94A3B8;
+}
+
+.rodape .container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.rodape-colunas {
+    display: grid;
+    grid-template-columns: 1.5fr repeat(3, 1fr);
+    gap: 40px;
+    padding-bottom: 45px;
+}
+
+.coluna img {
+    width: 150px;
+    height: auto;
+    margin-bottom: 18px;
+}
+
+.coluna p,
+.coluna li {
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.coluna > p {
+    max-width: 260px;
+}
+
+.coluna h4 {
+    margin-bottom: 18px;
+    color: var(--branco);
+    font-size: 16px;
+}
+
+.coluna h3 {
+    margin: 18px 0 6px;
+    color: var(--branco);
+    font-size: 14px;
+}
+
+.coluna ul {
+    padding: 0;
+    list-style: none;
+}
+
+.coluna li {
+    margin-bottom: 8px;
+}
+
+.coluna a {
+    color: inherit;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.coluna a:hover {
+    color: var(--branco);
+}
+
+.redes-sociais {
+    display: flex;
+    gap: 16px;
+    color: var(--branco);
+    font-size: 20px;
+}
+
+.rodape-base {
+    padding-top: 24px;
+    border-top: 1px solid rgba(148, 163, 184, 0.2);
+    text-align: center;
+    font-size: 13px;
+}
+
+@media (max-width: 900px) {
+    .conteudo {
+        padding: 80px 5%;
+    }
+
+    .cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .rodape {
+        padding: 60px 5% 24px;
+    }
+
+    .rodape-colunas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 700px) {
+    .conteudo {
+        padding: 70px 5%;
+    }
+
+    .topo {
+        margin-bottom: 40px;
+    }
+
+    .cards-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+        margin-bottom: 16px;
+    }
+
+    .card {
+        min-height: auto;
+    }
+
+    .rodape-colunas {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+}
+
+.conteudo {
+    padding-top: 56px;
+}
+
+.estudante-hero {
+    max-width: 1200px;
+    min-height: 470px;
+    margin: 0 auto 58px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, .95fr);
+    align-items: center;
+    gap: clamp(36px, 7vw, 82px);
+}
+
+.estudante-hero-conteudo {
+    max-width: 600px;
+}
+
+.estudante-tag,
+.estudante-cta > div > span {
+    display: inline-block;
+    margin-bottom: 16px;
+    color: var(--turquesa);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1.3px;
+}
+
+.estudante-hero h1 {
+    margin-bottom: 20px;
+    color: var(--texto);
+    font-size: clamp(38px, 5vw, 58px);
+    line-height: 1.08;
+    letter-spacing: -1.7px;
+}
+
+.estudante-hero p {
+    max-width: 560px;
+    margin-bottom: 28px;
+    color: var(--texto-secundario);
+    font-size: 17px;
+    line-height: 1.75;
+}
+
+.estudante-hero-botoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.estudante-botao {
+    min-height: 50px;
+    padding: 12px 22px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #FFFFFF;
+    text-align: center;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 700;
+    border: 1px solid transparent;
+    border-radius: 12px;
+    background: linear-gradient(135deg, var(--roxo), #8E24D4);
+    box-shadow: 0 10px 24px rgba(168, 32, 245, .2);
+    transition: transform .25s ease, box-shadow .25s ease, background-color .25s ease;
+}
+
+.estudante-botao:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 30px rgba(168, 32, 245, .3);
+}
+
+.estudante-botao-secundario {
+    color: var(--texto);
+    border-color: var(--borda);
+    background: #FFFFFF;
+    box-shadow: none;
+}
+
+.estudante-botao-secundario:hover {
+    border-color: var(--roxo-claro);
+    box-shadow: var(--sombra);
+}
+
+.estudante-hero-imagem {
+    position: relative;
+    min-height: 420px;
+    overflow: hidden;
+    isolation: isolate;
+    margin: 0;
+    border: 8px solid #FFFFFF;
+    border-radius: 32px;
+    background: var(--roxo-claro);
+    box-shadow: 0 28px 70px rgba(17, 24, 39, .14);
+}
+
+.estudante-hero-imagem::after {
+    content: "";
+    position: absolute;
+    z-index: 1;
+    inset: 45% 0 0;
+    background: linear-gradient(180deg, transparent, rgba(17, 24, 39, .62));
+}
+
+.estudante-hero-imagem img {
+    position: absolute;
+    z-index: 0;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .65s ease;
+}
+
+.estudante-hero-imagem:hover img {
+    transform: scale(1.04);
+}
+
+.estudante-hero-imagem figcaption {
+    position: absolute;
+    z-index: 2;
+    right: 22px;
+    bottom: 22px;
+    left: 22px;
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.estudante-destaques {
+    max-width: 1200px;
+    margin: 0 auto 60px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.estudante-destaque {
+    padding: 26px;
+    border: 1px solid var(--borda);
+    border-radius: 18px;
+    background: #FFFFFF;
+    box-shadow: 0 8px 25px rgba(17, 24, 39, .04);
+    transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease;
+}
+
+.estudante-destaque:hover {
+    transform: translateY(-5px);
+    border-color: rgba(168, 32, 245, .25);
+    box-shadow: var(--sombra-hover);
+}
+
+.estudante-destaque > span {
+    display: inline-flex;
+    width: 38px;
+    height: 38px;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 18px;
+    color: var(--roxo);
+    font-size: 12px;
+    font-weight: 800;
+    border-radius: 50%;
+    background: rgba(168, 32, 245, .09);
+}
+
+.estudante-destaque h2 {
+    margin-bottom: 10px;
+    font-size: 19px;
+    line-height: 1.35;
+}
+
+.estudante-destaque p {
+    color: var(--texto-secundario);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.estudante-cenas {
+    max-width: 1200px;
+    margin: 0 auto 72px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.estudante-cenas figure {
+    position: relative;
+    min-height: 230px;
+    overflow: hidden;
+    margin: 0;
+    border-radius: 18px;
+    background: var(--azul-claro);
+    box-shadow: var(--sombra);
+}
+
+.estudante-cenas figure::after {
+    content: "";
+    position: absolute;
+    inset: 35% 0 0;
+    background: linear-gradient(180deg, transparent, rgba(17, 24, 39, .75));
+}
+
+.estudante-cenas img {
+    width: 100%;
+    height: 100%;
+    min-height: 230px;
+    display: block;
+    object-fit: cover;
+    transition: transform .6s ease;
+}
+
+.estudante-cenas figure:hover img {
+    transform: scale(1.05);
+}
+
+.estudante-cenas figcaption {
+    position: absolute;
+    z-index: 1;
+    right: 18px;
+    bottom: 18px;
+    left: 18px;
+    color: #FFFFFF;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.45;
+}
+
+.estudante-jornada {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 52px 0 18px;
+    border-top: 1px solid rgba(229, 231, 235, .8);
+}
+
+.estudante-jornada .topo {
+    margin-bottom: 40px;
+}
+
+.estudante-jornada .topo::before {
+    display: none;
+}
+
+.estudante-jornada .topo h2 {
+    color: var(--texto);
+    font-size: clamp(30px, 4vw, 42px);
+}
+
+.estudante-jornada .topo p {
+    margin-top: 12px;
+    color: var(--texto-secundario);
+    font-size: 16px;
+}
+
+.estudante-cta {
+    max-width: 1200px;
+    margin: 44px auto 0;
+    padding: 38px 42px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 28px;
+    border: 1px solid rgba(168, 32, 245, .12);
+    border-radius: 22px;
+    background: linear-gradient(115deg, rgba(168, 32, 245, .07), rgba(0, 191, 195, .08)), #FFFFFF;
+}
+
+.estudante-cta > div {
+    max-width: 700px;
+}
+
+.estudante-cta > div > span {
+    margin-bottom: 8px;
+}
+
+.estudante-cta h2 {
+    margin-bottom: 8px;
+    font-size: clamp(24px, 3vw, 32px);
+    line-height: 1.2;
+}
+
+.estudante-cta p {
+    color: var(--texto-secundario);
+    line-height: 1.65;
+}
+
+.estudante-cta .estudante-botao {
+    flex-shrink: 0;
+}
+
+@media (max-width: 900px) {
+    .estudante-hero {
+        grid-template-columns: minmax(0, 1fr) minmax(0, .9fr);
+        gap: 30px;
+    }
+
+    .estudante-hero-imagem {
+        min-height: 360px;
+    }
+
+    .estudante-destaques {
+        grid-template-columns: 1fr;
+    }
+
+    .estudante-cenas {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .estudante-cenas figure:last-child {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 700px) {
+    .conteudo {
+        padding-top: 38px;
+    }
+
+    .estudante-hero {
+        grid-template-columns: 1fr;
+        min-height: 0;
+        margin-bottom: 38px;
+        gap: 28px;
+    }
+
+    .estudante-hero h1 {
+        font-size: clamp(36px, 10vw, 48px);
+        letter-spacing: -1.2px;
+    }
+
+    .estudante-hero p {
+        font-size: 16px;
+    }
+
+    .estudante-hero-botoes {
+        flex-direction: column;
+    }
+
+    .estudante-botao {
+        width: 100%;
+        min-height: 52px;
+    }
+
+    .estudante-hero-imagem {
+        min-height: 300px;
+        border-width: 5px;
+        border-radius: 24px;
+    }
+
+    .estudante-hero-imagem figcaption {
+        right: 16px;
+        bottom: 16px;
+        left: 16px;
+        font-size: 14px;
+    }
+
+    .estudante-destaques {
+        gap: 12px;
+        margin-bottom: 42px;
+    }
+
+    .estudante-destaque {
+        padding: 22px;
+    }
+
+    .estudante-cenas {
+        grid-template-columns: 1fr;
+        gap: 14px;
+        margin-bottom: 46px;
+    }
+
+    .estudante-cenas figure,
+    .estudante-cenas figure:last-child {
+        min-height: 230px;
+        grid-column: auto;
+    }
+
+    .estudante-jornada {
+        padding-top: 38px;
+    }
+
+    .estudante-cta {
+        margin-top: 24px;
+        padding: 26px 22px;
+        align-items: stretch;
+        flex-direction: column;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .estudante-hero-imagem img,
+    .estudante-cenas img {
+        transition: none;
+    }
+}

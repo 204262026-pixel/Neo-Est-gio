@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#F8FAFC">
+    <title>Criar conta | Neo Estágios</title>
+    <link rel="icon" href="Capturar.JPG">
+    <link rel="stylesheet" href="cadastro.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet" href="cadastro-profissional.css">
+</head>
+<body>
+    <header class="header">
+        <a class="logo" href="inicio.html" aria-label="Neo Estágios - início">
+            <img src="logo.png" alt="Neo Estágios">
+        </a>
+        <button class="menu-toggle" type="button" aria-controls="menu-principal" aria-expanded="false" aria-label="Abrir menu">
+            <span></span><span></span><span></span>
+        </button>
+        <nav class="menu" id="menu-principal" aria-label="Navegação principal">
+            <a href="inicio.html">Início</a>
+            <a href="sobre.html">Sobre a Neo</a>
+            <a href="empresa.html">Para Empresas</a>
+            <a href="vagas.php">Vagas</a>
+            <a href="estudante.html">Estudante</a>
+            <a href="login.html">Entrar</a>
+        </nav>
+    </header>
+
+    <main class="cadastro cadastro-pagina">
+        <div class="cadastro-layout">
+            <aside class="cadastro-apresentacao" aria-label="Sobre a Neo Estágios">
+                <span class="cadastro-selo">
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                        <path d="M12 3.5 19 7v5c0 4.2-2.9 7.5-7 9-4.1-1.5-7-4.8-7-9V7l7-3.5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+                        <path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    O começo da sua próxima etapa
+                </span>
+                <h1>Seu próximo passo profissional começa aqui.</h1>
+                <p>Crie seu perfil para conhecer oportunidades e acompanhar suas candidaturas em um só lugar.</p>
+
+                <ul class="cadastro-beneficios">
+                    <li>
+                        <span class="beneficio-icone" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none"><path d="M4 19.5V6.8A2.8 2.8 0 0 1 6.8 4H20v13H6.8A2.8 2.8 0 0 0 4 19.5Zm0 0A2.5 2.5 0 0 0 6.5 22H20" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 8h8M8 11h7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+                        </span>
+                        <span><strong>Oportunidades em várias áreas</strong><small>Explore vagas alinhadas aos seus interesses.</small></span>
+                    </li>
+                    <li>
+                        <span class="beneficio-icone" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.5" stroke="currentColor" stroke-width="1.7"/><path d="M5 20a7 7 0 0 1 14 0M18 5.5a3 3 0 0 1 0 5.8M20 15a5 5 0 0 1 2 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+                        </span>
+                        <span><strong>Seu perfil, do seu jeito</strong><small>Não precisa estar matriculado em uma instituição para criar sua conta.</small></span>
+                    </li>
+                </ul>
+
+                <div class="cadastro-nota">
+                    <span aria-hidden="true">✓</span>
+                    <p><strong>Cadastro gratuito e simples</strong><br>Leva poucos minutos para começar.</p>
+                </div>
+            </aside>
+
+            <section class="cadastro-formulario-wrap" aria-labelledby="titulo-cadastro">
+                <div class="cadastro-titulo">
+                    <span class="cadastro-etiqueta">CRIE SEU PERFIL</span>
+                    <h2 id="titulo-cadastro">Crie sua conta</h2>
+                    <p>Preencha seus dados para encontrar oportunidades.</p>
+                </div>
+
+                <form class="formulario cadastro-formulario" action="cadastro.php" method="post" id="form-cadastro">
+                    <div class="cadastro-campos">
+                        <div class="campo campo-largo">
+                            <label for="nome">Nome completo</label>
+                            <input type="text" id="nome" name="nome" placeholder="Como podemos chamar você?" maxlength="150" autocomplete="name" required>
+                        </div>
+                        <div class="campo">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" name="email" placeholder="voce@exemplo.com" maxlength="150" autocomplete="email" required>
+                        </div>
+                        <div class="campo">
+                            <label for="telefone">Telefone</label>
+                            <input type="tel" id="telefone" name="telefone" placeholder="(11) 99999-9999" maxlength="20" autocomplete="tel" required>
+                        </div>
+                        <div class="campo campo-largo">
+                            <label for="cidade">Cidade</label>
+                            <input type="text" id="cidade" name="cidade" placeholder="Sua cidade" maxlength="100" autocomplete="address-level2" required>
+                        </div>
+                        <div class="campo">
+                            <div class="cadastro-label-linha">
+                                <label for="senha">Senha</label>
+                                <button class="senha-alternar" type="button" data-password-toggle="senha" aria-pressed="false">Mostrar</button>
+                            </div>
+                            <input type="password" id="senha" name="senha" placeholder="Crie uma senha" minlength="8" autocomplete="new-password" required>
+                        </div>
+                        <div class="campo">
+                            <div class="cadastro-label-linha">
+                                <label for="confirmar-senha">Confirmar senha</label>
+                                <button class="senha-alternar" type="button" data-password-toggle="confirmar-senha" aria-pressed="false">Mostrar</button>
+                            </div>
+                            <input type="password" id="confirmar-senha" name="confirmar-senha" placeholder="Digite a senha novamente" minlength="8" autocomplete="new-password" aria-describedby="senha-confirmacao" required>
+                            <p class="senha-confirmacao" id="senha-confirmacao" aria-live="polite" hidden></p>
+                        </div>
+                    </div>
+
+                    <section class="confirmacao-dados" aria-labelledby="titulo-confirmacao-dados">
+                        <div class="confirmacao-dados-cabecalho">
+                            <span class="confirmacao-dados-icone" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none">
+                                    <path d="M8 4.5h8a2 2 0 0 1 2 2v13H6v-13a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+                                    <path d="M9 9h6M9 12.5h6M9 16h3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+                                </svg>
+                            </span>
+                            <div>
+                                <h3 id="titulo-confirmacao-dados">Confirmação dos dados</h3>
+                                <p>Confira suas informações antes de concluir o cadastro.</p>
+                            </div>
+                        </div>
+                        <dl class="resumo-dados">
+                            <div class="resumo-dado">
+                                <dt>Nome</dt>
+                                <dd id="resumo-nome">Ainda não informado</dd>
+                            </div>
+                            <div class="resumo-dado">
+                                <dt>E-mail</dt>
+                                <dd id="resumo-email">Ainda não informado</dd>
+                            </div>
+                            <div class="resumo-dado">
+                                <dt>Telefone</dt>
+                                <dd id="resumo-telefone">Ainda não informado</dd>
+                            </div>
+                            <div class="resumo-dado">
+                                <dt>Cidade</dt>
+                                <dd id="resumo-cidade">Ainda não informada</dd>
+                            </div>
+                        </dl>
+                    </section>
+
+                    <div class="acao cadastro-acao">
+                        <button type="submit">Criar minha conta <span aria-hidden="true">→</span></button>
+                    </div>
+                    <p class="cadastro-login">Já tem uma conta? <a href="login.html">Entrar</a></p>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Neo Estágios. Todos os direitos reservados.</p>
+    </footer>
+    <script src="cadastro.js"></script>
+    <script src="responsive.js"></script>
+</body>
+</html>
